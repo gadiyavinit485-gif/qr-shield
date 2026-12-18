@@ -291,3 +291,39 @@ main {
   border: 2px dashed #111;
   border-radius: 8px;
 }
+header { flex-wrap: wrap; gap: 10px; }
+
+.header-tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-tools select {
+  padding: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  border: 3px solid #111;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+
+.simple-box { display: none; text-align: center; padding: 8px 0 4px 0; }
+body.simple .simple-box { display: block; }
+
+.big-emoji { font-size: 72px; line-height: 1; }
+.big-verdict { font-size: 40px; font-weight: bold; margin: 8px 0; }
+.big-action { font-size: 26px; font-weight: bold; margin: 8px 0; }
+.pin-note { font-size: 20px; margin: 8px 0 14px 0; }
+.btn.big { font-size: 24px; padding: 14px 28px; }
+
+body.simple #techBox.collapsed { display: none; }
+
+#toggleFullBtn { display: none; }
+body.simple #toggleFullBtn { display: inline-block; margin-top: 10px; }
+
+body.simple #resultCard li { font-size: 22px; }
+body.simple #resultCard h3 { font-size: 24px; }
+body.simple .alert-buttons a { font-size: 20px; }
